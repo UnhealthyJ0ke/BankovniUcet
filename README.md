@@ -1,1 +1,1 @@
-# BankovniUcet
+# Kill yourself
